@@ -1,0 +1,85 @@
+[
+  {
+"id": "teacher-1",
+"name": "أستاذ سامح الدريدي",
+"bio": "أستاذ علوم اعلامية معتمد مع خبرة تفوق 2 سنة في التدريس بالمدارس الحكومية والخاصة. متخصص في تحضير تلاميذ الباكالوريا وتقديم دروس مكثفة. نجح طلابي في الحصول على معدلات عالية في امتحانات الباكالوريا منذ سنوات. أسلوبي مبني على الفهم العميق لا الحفظ.",
+"shortBio": "أستاذ 2+ سنة خبرة، متخصص في الاعلامية و الرياضيات و الفيزياء وعلوم و الفرنسية و الانجليزية",
+"avatar": "https://media.licdn.com/dms/image/v2/D4D03AQFQhWVqb0lUPQ/profile-displayphoto-crop_800_800/B4DZzYw6seKYAI-/0/1773163228894?e=1783555200&v=beta&t=ce1LO3RWKCGi9YiYVB2TeTZvJAl14wgXLbVKUjSw_JU",
+"subjects": ["الرياضيات", "الإعلامية", "الفيزياء", "العلوم", "الإنجليزية", "الفرنسية"],
+"skills": ["باكالوريا", "دروس خصوصية", "رياضيات جامعية", "حل مسائل", "تمارين تطبيقية"],
+"categories": ["computer-science"],
+"rating": 5,
+"reviewCount": 3,
+"studentsCount": 10,
+"coursesCount": 2,
+"pricePerHour": 50,
+"whatsapp": "+21620663043",
+"email": "dridisemeh@platformy.tn",
+"facebook": "https://facebook.com/dridisemeh",
+"instagram": "https://instagram.com/dridisemeh",
+"location": " سليانة",
+"experience": 2,
+"education": "أستاذية في الرياضيات - كلية العلوم تونس",
+"certifications": ["شهادة في التربية والتعليم", "دبلوم في طرق التدريس الحديثة", "شهادة في اللغة الإنجليزية", "شهادة في اللغة الفرنسية", "دبلوم في علوم الحاسوب"],
+"availability": ["الإثنين", "الثلاثاء", "الأربعاء", "الخميس", "السبت"],
+"languages": ["العربية", "الفرنسية"],
+"featured": true,
+"verified": true,
+"reviews": [
+{
+"id": "r1",
+"authorName": "أمير بن حسن",
+"authorAvatar": "https://i.pravatar.cc/40?img=12",
+"rating": 5,
+"comment": "أستاذ ممتاز، شرحه واضح وطريقته مميزة. نجحت في الباكالوريا بفضله!",
+"date": "2024-06-15"
+},
+{
+"id": "r2",
+"authorName": "مريم الشابي",
+"authorAvatar": "https://i.pravatar.cc/40?img=5",
+"rating": 5,
+"comment": "خير أستاذ تعاملت معاه، صبور ويشرح بالتفصيل. ننصح بيه",
+"date": "2024-05-20"
+}
+]
+},
+  {
+"id": "teacher-2",
+"name": "أستاذة سوار الرياحي",
+"bio": "أستاذة اقتصاد و تصرف معتمدة مع خبرة تفوق 2 سنوات في التدريس بالمدارس الحكومية والخاصة. أدرّس اقتصاد و تصرف بطريقة عملية مباشرة.",
+"shortBio": "أستاذة 2+ سنة خبرة، متخصصة في الاقتصاد و التصرف و التاريخ و الجغرافيا",
+"avatar": "https://scontent.ftun14-1.fna.fbcdn.net/v/t39.30808-1/644482699_2098566407655020_3881144975147714028_n.jpg?stp=dst-jpg_tt6&cstp=mx828x828&ctp=s480x480&_nc_cat=108&ccb=1-7&_nc_sid=e99d92&_nc_ohc=VoKW32LiQ0QQ7kNvwGqiznh&_nc_oc=Adre2Rjmq3b0qUxiWqucO5Bl5pPAumBVH5M0IO7V-6wEdN40bNfQi8SBgmsthIqceEc&_nc_zt=24&_nc_ht=scontent.ftun14-1.fna&_nc_gid=ox0AciCdoXIZhfaB6p-xIQ&_nc_ss=7a2a8&oh=00_Af_Okndm80rkL6rAxEhd0O1-t0CZsF_1vEdV26peyHavpw&oe=6A3E4A34",
+"subjects": ["اقتصاد", "تصرف", "الفرنسية", "الإنجليزية","التاريخ","الجغرافيا"],
+"skills": ["اقتصاد", "تصرف", "الفرنسية", "الإنجليزية", "التاريخ", "الجغرافيا"],
+"categories": ["economics-management"],
+"rating": 5,
+"reviewCount": 3,
+"studentsCount": 10,
+"coursesCount": 8,
+"pricePerHour": 50,
+"whatsapp": "+21620663043",
+"email": "fatima.mrabat@platformy.tn",
+"facebook": "https://www.facebook.com/siwar.riahi.7374",
+"instagram": "https://www.instagram.com/siwar_riahi_88/",
+"location": "سليانة",
+"experience": 2,
+"education": "أستاذة اقتصاد و تصرف - أستاذة اقتصاد و تصرف",
+"certifications": [],
+"availability": ["الإثنين", "الثلاثاء", "الجمعة", "السبت", "الأحد"],
+"languages": ["العربية", "الفرنسية", "الإنجليزية"],
+"featured": true,
+"verified": true,
+"reviews": [
+{
+"id": "r3",
+"authorName": "يوسف الطرابلسي",
+"authorAvatar": "https://i.pravatar.cc/40?img=33",
+"rating": 5,
+"comment": "أحسن أستاذة تعلمت منها البرمجة، شرح عملي ومباشر. شكراً جزيلاً!",
+"date": "2024-07-02"
+}
+]
+}
+ 
+]

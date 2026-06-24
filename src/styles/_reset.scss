@@ -1,0 +1,9 @@
+// _reset.scss — Minimal CSS reset
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { min-height: 100vh; }
+hr { border: none; border-top: 1px solid var(--color-border); margin: 1.5rem 0; }
+ul, ol { list-style: none; }
+table { border-collapse: collapse; }
+input, button, textarea, select { font: inherit; }
+p, h1, h2, h3, h4, h5, h6 { overflow-wrap: break-word; }

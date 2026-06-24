@@ -1,0 +1,242 @@
+// login.component.scss — Premium Auth Design
+
+.auth-page {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-hero);
+  overflow: hidden;
+  padding: 6rem 1rem 2rem;
+
+  &__bg {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+
+  &__blob {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.35;
+    pointer-events: none;
+
+    &--1 {
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, #3B82F6, #7C3AED);
+      top: -100px;
+      right: -100px;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    &--2 {
+      width: 400px;
+      height: 400px;
+      background: radial-gradient(circle, #8B5CF6, #0EA5E9);
+      bottom: -50px;
+      left: -80px;
+      animation: float 8s ease-in-out infinite reverse;
+    }
+  }
+
+  &__grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+  }
+
+  &__content {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    max-width: 460px;
+  }
+}
+
+.auth-card {
+  padding: 2.5rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(24px) !important;
+  -webkit-backdrop-filter: blur(24px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  animation: fadeInUp 0.5s ease both;
+
+  @media (max-width: 600px) {
+    padding: 2rem 1.5rem;
+  }
+
+  &__header {
+    margin-bottom: 2rem;
+  }
+
+  &__logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+
+    img {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.1);
+    }
+  }
+
+  &__title {
+    font-size: 1.75rem;
+    font-weight: 900;
+    color: white !important;
+    margin-bottom: 0.5rem;
+  }
+
+  &__subtitle {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.65) !important;
+    margin-bottom: 0;
+  }
+
+  &__footer {
+    p { color: rgba(255, 255, 255, 0.65) !important; }
+    a { color: rgba(255, 255, 255, 0.9) !important; font-weight: 700; }
+  }
+}
+
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+
+  &__line {
+    flex: 1;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.15);
+  }
+
+  &__text {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.5);
+    white-space: nowrap;
+  }
+}
+
+.form-label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+
+  .input-icon {
+    position: absolute;
+    right: 1rem;
+    font-size: 1rem;
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .form-input {
+    width: 100%;
+    padding: 0.875rem 3rem 0.875rem 1rem;
+    border: 1.5px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0.75rem;
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+    font-size: 0.95rem;
+    font-family: inherit;
+    transition: all 0.25s ease;
+
+    &::placeholder { color: rgba(255, 255, 255, 0.4); }
+
+    &:focus {
+      border-color: rgba(255, 255, 255, 0.5);
+      box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.1);
+      background: rgba(255, 255, 255, 0.12);
+      outline: none;
+    }
+
+    &.is-invalid {
+      border-color: rgba(220, 38, 38, 0.7);
+      &:focus { box-shadow: 0 0 0 4px rgba(220, 38, 38, 0.2); }
+    }
+  }
+}
+
+.form-checkbox {
+  width: 1rem;
+  height: 1rem;
+  accent-color: var(--color-primary);
+  cursor: pointer;
+}
+
+.text-sm { font-size: 0.875rem; }
+.font-semibold { font-weight: 600; }
+.font-bold { font-weight: 700; }
+
+.hover-underline {
+  &:hover { text-decoration: underline; }
+}
+
+.cursor-pointer { cursor: pointer; }
+.block { display: block; }
+
+.error-msg {
+  font-size: 0.78rem;
+  color: #FCA5A5 !important;
+  margin-top: 0.25rem;
+}
+
+.global-error {
+  padding: 0.75rem;
+  background: rgba(220, 38, 38, 0.15);
+  border: 1px solid rgba(220, 38, 38, 0.3);
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  color: #FCA5A5 !important;
+}
+
+.text-primary { color: rgba(255, 255, 255, 0.9) !important; }
+.text-danger { color: #FCA5A5 !important; }
+.text-secondary { color: rgba(255, 255, 255, 0.6) !important; }
+.text-muted { color: rgba(255, 255, 255, 0.5) !important; }
+
+.loader {
+  display: inline-block;
+  width: 1.2rem;
+  height: 1.2rem;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-20px) scale(1.03); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

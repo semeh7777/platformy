@@ -1,0 +1,37 @@
+{
+  "NAVBAR": {
+    "HOME": "Accueil",
+    "COURSES": "Cours",
+    "TEACHERS": "Professeurs",
+    "SERVICES": "Services",
+    "CONTACT": "Contactez-nous",
+    "WHATSAPP": "WhatsApp",
+    "WHATSAPP_CONNECT": "Connecter via WhatsApp",
+    "LIGHT_MODE": "Passer au mode clair",
+    "DARK_MODE": "Passer au mode sombre",
+    "SUBTITLE": "Plateforme éducative tunisienne"
+  },
+  "FOOTER": {
+    "ABOUT": "Sameh Academy, la première plateforme d'enseignement à distance en Tunisie. Nous proposons des cours de soutien, des formations et des services numériques intégrés.",
+    "QUICK_LINKS": "Liens Rapides",
+    "CONTACT_US": "Contactez-nous",
+    "ALL_RIGHTS_RESERVED": "Tous droits réservés",
+    "SAMEH_ACADEMY": "Sameh Academy"
+  },
+  "HERO": {
+    "BADGE": "La première plateforme éducative en Tunisie",
+    "TITLE_1": "Apprenez sans limites",
+    "TITLE_2": "avec les meilleurs professeurs",
+    "DESCRIPTION": "La plateforme Sameh Academy réunit les meilleurs professeurs, cours et services éducatifs en un seul endroit. Cours particuliers, cours en ligne, et services numériques — tout ce dont vous avez besoin pour réussir !",
+    "START_LEARNING": "Commencez à apprendre maintenant",
+    "BROWSE_TEACHERS": "Parcourir les professeurs",
+    "SEARCH_PLACEHOLDER": "Rechercher une matière, un professeur ou un service...",
+    "SEARCH_TITLE": "Trouvez vos cours",
+    "STATS": {
+      "TEACHERS": "Professeur certifié",
+      "COURSES": "Cours éducatif",
+      "STUDENTS": "Étudiant bénéficiaire",
+      "RATING": "Note moyenne"
+    }
+  }
+}

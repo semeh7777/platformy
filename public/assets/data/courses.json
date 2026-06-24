@@ -1,0 +1,614 @@
+[
+  {
+    "id": "course-001",
+    "title": "الرياضيات الشاملة للباكالوريا",
+    "shortDescription": "دورة متكاملة في الرياضيات للتلاميذ المقبلين على امتحان الباكالوريا",
+    "description": "دورة شاملة تغطي جميع فصول الرياضيات المقررة على باكالوريا علوم وتقنية ورياضيات. ستتعلم الجبر، الهندسة، التحليل الرياضي، والإحصاء مع حل مئات التمارين والمسائل. الدورة مقسمة إلى وحدات واضحة مع اختبارات بعد كل وحدة.",
+    "category": "mathematics",
+    "teacherId": "teacher-1",
+    "level": "advanced",
+    "price": 150,
+    "isFree": false,
+    "duration": "٤٨ ساعة",
+    "lessonsCount": 64,
+    "studentsCount": 512,
+    "rating": 4.9,
+    "reviewCount": 87,
+    "thumbnail": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+    "tags": ["باكالوريا", "رياضيات", "جبر", "هندسة", "تحليل"],
+    "objectives": [
+      "إتقان جميع فصول الرياضيات المقررة للباكالوريا",
+      "القدرة على حل مسائل معقدة في وقت قياسي",
+      "فهم عميق للمفاهيم الرياضية لا مجرد حفظ",
+      "الاستعداد الكامل لامتحانات الدورتين"
+    ],
+    "requirements": ["مستوى السنة الثالثة ثانوي", "دفتر وقلم للتمارين"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "الجبر والتحليل",
+        "lessons": [
+          { "id": "l1", "title": "الاقترانات العددية - المراجعة الشاملة", "duration": "٤٥ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "الاشتقاق وتطبيقاته", "duration": "٦٠ دقيقة", "isFree": false, "type": "video" },
+          { "id": "l3", "title": "التكامل والحساب التفاضلي", "duration": "٥٥ دقيقة", "isFree": false, "type": "video" },
+          { "id": "l4", "title": "تمارين الجبر - الحصة التطبيقية", "duration": "٩٠ دقيقة", "isFree": false, "type": "live" }
+        ]
+      },
+      {
+        "id": "sec-2",
+        "title": "الهندسة الفضائية",
+        "lessons": [
+          { "id": "l5", "title": "الفضاء والمستقيمات والمستويات", "duration": "٥٠ دقيقة", "isFree": false, "type": "video" },
+          { "id": "l6", "title": "حساب المثلثات في الفضاء", "duration": "٤٥ دقيقة", "isFree": false, "type": "video" },
+          { "id": "l7", "title": "اختبار الهندسة الفضائية", "duration": "٣٠ دقيقة", "isFree": false, "type": "quiz" }
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev1",
+        "authorName": "أنس المسعودي",
+        "authorAvatar": "https://i.pravatar.cc/40?img=15",
+        "rating": 5,
+        "comment": "أحسن دورة تعلمتها في حياتي! الأستاذ يشرح بوضوح تام ونجحت بامتياز.",
+        "date": "2024-07-05"
+      },
+      {
+        "id": "rev2",
+        "authorName": "دنيا بلحاج",
+        "authorAvatar": "https://i.pravatar.cc/40?img=25",
+        "rating": 5,
+        "comment": "الدورة شاملة جداً، التمارين كثيرة ومتنوعة. ننصح بيها لكل تلميذ باكالوريا.",
+        "date": "2024-06-20"
+      }
+    ],
+    "language": "العربية والفرنسية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": true,
+    "lastUpdated": "2024-09-01",
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": "course-002",
+    "title": "تعلم البرمجة بـ Python من الصفر",
+    "shortDescription": "ابدأ رحلتك في البرمجة مع أقوى لغة في العالم، Python",
+    "description": "دورة شاملة لتعلم Python من الصفر حتى الاحتراف. ستتعلم أساسيات البرمجة، الهياكل والخوارزميات، البرمجة الكائنية، ثم تطبيقات عملية في تحليل البيانات والذكاء الاصطناعي.",
+    "category": "computer-science",
+    "teacherId": "teacher-2",
+    "level": "beginner",
+    "price": 120,
+    "isFree": false,
+    "duration": "٣٦ ساعة",
+    "lessonsCount": 48,
+    "studentsCount": 728,
+    "rating": 4.8,
+    "reviewCount": 143,
+    "thumbnail": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=800&q=80",
+    "tags": ["Python", "برمجة", "ذكاء اصطناعي", "تحليل بيانات", "مبتدئون"],
+    "objectives": [
+      "تعلم أساسيات Python من الصفر",
+      "بناء برامج وتطبيقات حقيقية",
+      "فهم مفاهيم البرمجة الكائنية",
+      "استخدام Python في تحليل البيانات"
+    ],
+    "requirements": ["لا يتطلب خبرة مسبقة في البرمجة", "كمبيوتر متصل بالإنترنت"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "مقدمة في Python",
+        "lessons": [
+          { "id": "l1", "title": "ما هي البرمجة ولماذا Python؟", "duration": "٢٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "تثبيت Python وإعداد البيئة", "duration": "٢٥ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l3", "title": "المتغيرات وأنواع البيانات", "duration": "٤٠ دقيقة", "isFree": false, "type": "video" }
+        ]
+      },
+      {
+        "id": "sec-2",
+        "title": "الهياكل والخوارزميات",
+        "lessons": [
+          { "id": "l4", "title": "القوائم والمصفوفات", "duration": "٤٥ دقيقة", "isFree": false, "type": "video" },
+          { "id": "l5", "title": "الحلقات والشروط", "duration": "٥٠ دقيقة", "isFree": false, "type": "video" },
+          { "id": "l6", "title": "الاقترانات والمعاملات", "duration": "٤٠ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev3",
+        "authorName": "بلال الحمدوني",
+        "authorAvatar": "https://i.pravatar.cc/40?img=18",
+        "rating": 5,
+        "comment": "دورة رائعة جداً! بدأت من الصفر والآن أكتب برامج حقيقية. شكراً أستاذة فاطمة!",
+        "date": "2024-08-10"
+      }
+    ],
+    "language": "العربية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": true,
+    "lastUpdated": "2024-09-15",
+    "createdAt": "2024-02-01"
+  },
+  {
+    "id": "course-003",
+    "title": "اللغة الإنجليزية للمستوى المتوسط B2",
+    "shortDescription": "طوّر مستواك في الإنجليزية وتأهل لامتحان IELTS",
+    "description": "دورة متكاملة للوصول إلى المستوى B2 في اللغة الإنجليزية. تشمل القراءة والكتابة والاستماع والمحادثة مع تركيز على الإنجليزية الأكاديمية والمهنية. مثالية للتحضير لامتحانات IELTS وTOEFL.",
+    "category": "languages",
+    "teacherId": "teacher-4",
+    "level": "intermediate",
+    "price": 100,
+    "isFree": false,
+    "duration": "٣٢ ساعة",
+    "lessonsCount": 42,
+    "studentsCount": 445,
+    "rating": 4.9,
+    "reviewCount": 98,
+    "thumbnail": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=80",
+    "tags": ["إنجليزية", "IELTS", "B2", "محادثة", "كتابة أكاديمية"],
+    "objectives": [
+      "الوصول إلى المستوى B2 في اللغة الإنجليزية",
+      "إتقان مهارات المحادثة والكتابة",
+      "الاستعداد لامتحانات IELTS",
+      "بناء مفردات واسعة ومتنوعة"
+    ],
+    "requirements": ["مستوى A2 أساسي في الإنجليزية", "رغبة في التعلم والمثابرة"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "مراجعة القواعد الأساسية",
+        "lessons": [
+          { "id": "l1", "title": "الأزمنة والأفعال المساعدة", "duration": "٤٥ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "تحسين النطق والإيقاع", "duration": "٣٠ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev4",
+        "authorName": "سارة بن عيسى",
+        "authorAvatar": "https://i.pravatar.cc/40?img=7",
+        "rating": 5,
+        "comment": "حصلت على ٧.٠ في IELTS بعد هذه الدورة! الأستاذة نور رائعة ومتميزة.",
+        "date": "2024-09-01"
+      }
+    ],
+    "language": "العربية والإنجليزية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": false,
+    "lastUpdated": "2024-08-20",
+    "createdAt": "2024-03-10"
+  },
+  {
+    "id": "course-004",
+    "title": "الفيزياء للباكالوريا - علوم تجريبية",
+    "shortDescription": "فهم عميق للفيزياء وحل مسائل الباكالوريا بسهولة",
+    "description": "دورة متخصصة في فيزياء الباكالوريا علوم تجريبية. تغطي الميكانيك والكهرباء والبصريات والكيمياء مع التركيز على فهم الظواهر وتطبيقها في حل المسائل.",
+    "category": "physics",
+    "teacherId": "teacher-3",
+    "level": "advanced",
+    "price": 130,
+    "isFree": false,
+    "duration": "٤٠ ساعة",
+    "lessonsCount": 52,
+    "studentsCount": 298,
+    "rating": 4.7,
+    "reviewCount": 61,
+    "thumbnail": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=80",
+    "tags": ["فيزياء", "باكالوريا", "ميكانيك", "كهرباء", "علوم تجريبية"],
+    "objectives": [
+      "إتقان جميع فصول الفيزياء المقررة",
+      "القدرة على تحليل وحل المسائل المعقدة",
+      "فهم العلاقة بين النظرية والتطبيق",
+      "الاستعداد الكامل للامتحان"
+    ],
+    "requirements": ["السنة الثانية ثانوي علوم", "كراس للتمارين"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "الميكانيك",
+        "lessons": [
+          { "id": "l1", "title": "قوانين نيوتن وتطبيقاتها", "duration": "٥٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "الحركة الدورانية والدفع", "duration": "٤٥ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية والفرنسية",
+    "certificate": true,
+    "featured": false,
+    "bestseller": false,
+    "lastUpdated": "2024-07-10",
+    "createdAt": "2024-04-05"
+  },
+  {
+    "id": "course-005",
+    "title": "تصميم العروض التقديمية الاحترافية",
+    "shortDescription": "تعلم إنشاء عروض بصرية مذهلة بـ PowerPoint وCanva",
+    "description": "دورة عملية في تصميم العروض التقديمية الاحترافية باستخدام PowerPoint وCanva. ستتعلم قواعد التصميم البصري، اختيار الألوان، الخطوط، وبناء محتوى مقنع وجذاب.",
+    "category": "computer-science",
+    "teacherId": "teacher-6",
+    "level": "beginner",
+    "price": 0,
+    "isFree": true,
+    "duration": "١٢ ساعة",
+    "lessonsCount": 18,
+    "studentsCount": 892,
+    "rating": 4.8,
+    "reviewCount": 156,
+    "thumbnail": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80",
+    "tags": ["تصميم", "PowerPoint", "Canva", "عروض تقديمية", "مجاني"],
+    "objectives": [
+      "إنشاء عروض تقديمية احترافية ومقنعة",
+      "إتقان أدوات Canva وPowerPoint",
+      "تعلم قواعد التصميم البصري",
+      "بناء هوية بصرية متناسقة"
+    ],
+    "requirements": ["كمبيوتر أو هاتف ذكي", "حساب Canva مجاني"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "أساسيات التصميم",
+        "lessons": [
+          { "id": "l1", "title": "مبادئ التصميم البصري", "duration": "٢٥ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "نظرية الألوان ودلالاتها", "duration": "٣٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l3", "title": "الخطوط العربية في التصميم", "duration": "٢٠ دقيقة", "isFree": true, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [
+      {
+        "id": "rev5",
+        "authorName": "نادية الورغي",
+        "authorAvatar": "https://i.pravatar.cc/40?img=30",
+        "rating": 5,
+        "comment": "دورة رائعة ومجانية! تعلمت الكثير في وقت قصير.",
+        "date": "2024-09-10"
+      }
+    ],
+    "language": "العربية",
+    "certificate": false,
+    "featured": true,
+    "bestseller": false,
+    "lastUpdated": "2024-09-20",
+    "createdAt": "2024-05-01"
+  },
+  {
+    "id": "course-006",
+    "title": "مبادئ الاقتصاد والتصرف للباكالوريا",
+    "shortDescription": "دورة شاملة في الاقتصاد والتصرف لتلاميذ الباكالوريا",
+    "description": "دورة متكاملة تشمل مبادئ الاقتصاد الكلي والجزئي، والمحاسبة الأساسية، وإدارة الأعمال. مصممة خصيصاً لتلاميذ شعبة الاقتصاد والتصرف في الباكالوريا.",
+    "category": "economics",
+    "teacherId": "teacher-5",
+    "level": "intermediate",
+    "price": 110,
+    "isFree": false,
+    "duration": "٣٠ ساعة",
+    "lessonsCount": 38,
+    "studentsCount": 187,
+    "rating": 4.6,
+    "reviewCount": 42,
+    "thumbnail": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800&q=80",
+    "tags": ["اقتصاد", "تصرف", "باكالوريا", "محاسبة", "إدارة أعمال"],
+    "objectives": [
+      "فهم مبادئ الاقتصاد الكلي والجزئي",
+      "إتقان القيد المزدوج والمحاسبة الأساسية",
+      "تحليل البيانات الاقتصادية والمالية",
+      "الاستعداد الكامل لامتحان الباكالوريا"
+    ],
+    "requirements": ["السنة الثالثة اقتصاد وتصرف"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "الاقتصاد الكلي",
+        "lessons": [
+          { "id": "l1", "title": "النظام الاقتصادي وآليات السوق", "duration": "٤٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "العرض والطلب والتوازن", "duration": "٤٥ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية",
+    "certificate": true,
+    "featured": false,
+    "bestseller": false,
+    "lastUpdated": "2024-08-05",
+    "createdAt": "2024-04-20"
+  },
+  {
+    "id": "course-007",
+    "title": "علوم الحياة والأرض للباكالوريا",
+    "shortDescription": "مراجعة شاملة لمادة علوم الحياة والأرض",
+    "description": "دورة متميزة تغطي جميع محاور علوم الحياة والأرض لشعبة العلوم التجريبية. تشمل علم الوراثة، المناعة، وعلم الأعصاب مع حل مواضيع باكالوريا سابقة.",
+    "category": "science",
+    "teacherId": "teacher-1",
+    "level": "advanced",
+    "price": 140,
+    "isFree": false,
+    "duration": "٤٥ ساعة",
+    "lessonsCount": 55,
+    "studentsCount": 340,
+    "rating": 4.9,
+    "reviewCount": 75,
+    "thumbnail": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=80",
+    "tags": ["علوم", "باكالوريا", "وراثة", "مناعة", "SVT"],
+    "objectives": [
+      "فهم معمق لآليات التعبير الجيني",
+      "استيعاب مفاهيم المناعة وعلم الأعصاب",
+      "التدرب على منهجية الإجابة في الامتحان",
+      "الحصول على علامة ممتازة في الباكالوريا"
+    ],
+    "requirements": ["مستوى السنة الثالثة علوم تجريبية"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "علم الوراثة",
+        "lessons": [
+          { "id": "l1", "title": "نقل الخبر الوراثي والتعبير الجيني", "duration": "٦٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "القوانين الإحصائية لانتقال الصفات", "duration": "٥٠ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية والفرنسية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": false,
+    "lastUpdated": "2024-09-05",
+    "createdAt": "2024-05-15"
+  },
+  {
+    "id": "course-008",
+    "title": "اللغة الفرنسية للباكالوريا",
+    "shortDescription": "التحضير لاجتياز امتحان الفرنسية بنجاح",
+    "description": "دورة تركز على منهجية تحليل النصوص وإنتاج المقالات باللغة الفرنسية (Production Écrite). تتضمن مراجعة للقواعد الأساسية وتحليل أهم المواضيع المتوقعة.",
+    "category": "languages",
+    "teacherId": "teacher-4",
+    "level": "intermediate",
+    "price": 90,
+    "isFree": false,
+    "duration": "٢٥ ساعة",
+    "lessonsCount": 30,
+    "studentsCount": 420,
+    "rating": 4.5,
+    "reviewCount": 88,
+    "thumbnail": "https://images.unsplash.com/photo-1502657878315-188892f39c27?w=800&q=80",
+    "tags": ["فرنسية", "باكالوريا", "لغات", "كتابة"],
+    "objectives": [
+      "إتقان منهجية Production Écrite",
+      "تحليل النصوص وفهمها بدقة",
+      "تطوير رصيد لغوي غني بالفرنسية",
+      "تجاوز عقبة اللغة في الامتحان"
+    ],
+    "requirements": ["أساسيات اللغة الفرنسية"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "الإنتاج الكتابي",
+        "lessons": [
+          { "id": "l1", "title": "منهجية كتابة المقال الحجاجي", "duration": "٤٥ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "تطوير الحجج والأمثلة", "duration": "٤٠ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "الفرنسية والعربية",
+    "certificate": true,
+    "featured": false,
+    "bestseller": true,
+    "lastUpdated": "2024-08-25",
+    "createdAt": "2024-06-01"
+  },
+  {
+    "id": "course-009",
+    "title": "مطور جافا الشامل (Java Full Stack)",
+    "shortDescription": "تعلم لغة جافا وبناء تطبيقات الويب",
+    "description": "دورة معتمدة لتعلم برمجة جافا من الأساسيات إلى بناء تطبيقات الويب المعقدة باستخدام Spring Boot. تتضمن الدورة مشاريع عملية وشهادة معتمدة.",
+    "category": "computer-science",
+    "teacherId": "teacher-2",
+    "level": "intermediate",
+    "price": 160,
+    "isFree": false,
+    "duration": "٥٠ ساعة",
+    "lessonsCount": 70,
+    "studentsCount": 540,
+    "rating": 4.8,
+    "reviewCount": 112,
+    "thumbnail": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80",
+    "tags": ["Java", "برمجة", "Spring Boot", "Full Stack", "شهادة"],
+    "objectives": [
+      "إتقان لغة جافا والبرمجة الكائنية",
+      "بناء واجهات برمجة التطبيقات REST APIs",
+      "التعامل مع قواعد البيانات",
+      "تطوير تطبيقات ويب باستخدام Spring Boot"
+    ],
+    "requirements": ["أساسيات البرمجة", "جهاز كمبيوتر"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "أساسيات جافا",
+        "lessons": [
+          { "id": "l1", "title": "مقدمة في جافا", "duration": "٣٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "البرمجة الكائنية", "duration": "٤٥ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": false,
+    "lastUpdated": "2024-10-01",
+    "createdAt": "2024-06-15"
+  },
+  {
+    "id": "course-010",
+    "title": "تطوير الويب الشامل: HTML, CSS & JavaScript",
+    "shortDescription": "ابدأ رحلتك في تطوير الويب واصنع مواقع تفاعلية",
+    "description": "الدورة المثالية والمصممة لتأهيلك لسوق العمل في تطوير الواجهات الأمامية. ستتعلم بناء مواقع ويب متجاوبة وتفاعلية باستخدام HTML5, CSS3, و JavaScript الحديثة.",
+    "category": "computer-science",
+    "teacherId": "teacher-6",
+    "level": "beginner",
+    "price": 140,
+    "isFree": false,
+    "duration": "٤٠ ساعة",
+    "lessonsCount": 65,
+    "studentsCount": 1200,
+    "rating": 4.9,
+    "reviewCount": 350,
+    "thumbnail": "https://images.unsplash.com/photo-1547658719-da2b51169166?w=800&q=80",
+    "tags": ["HTML", "CSS", "JavaScript", "تطوير الويب", "Frontend", "شهادة"],
+    "objectives": [
+      "بناء صفحات ويب هيكلية باستخدام HTML",
+      "تصميم مواقع جذابة ومتجاوبة باستخدام CSS",
+      "إضافة التفاعل للموقع باستخدام JavaScript",
+      "إنشاء مشاريع حقيقية لعرضها في معرض أعمالك"
+    ],
+    "requirements": ["لا يتطلب خبرة مسبقة", "شغف للتعلم"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "أساسيات تطوير الويب",
+        "lessons": [
+          { "id": "l1", "title": "مقدمة في HTML", "duration": "٢٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "تنسيق الصفحات باستخدام CSS", "duration": "٣٥ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية والإنجليزية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": true,
+    "lastUpdated": "2024-10-10",
+    "createdAt": "2024-02-20"
+  },
+  {
+    "id": "course-011",
+    "title": "احتراف إطار العمل Angular",
+    "shortDescription": "طور تطبيقات ويب أحادية الصفحة قوية وسريعة",
+    "description": "دورة متقدمة لتعلم إطار عمل أنجولار (Angular) من جوجل. ستتعلم المكونات، التوجيهات، الخدمات، وكيفية التعامل مع واجهات برمجة التطبيقات لبناء تطبيقات ويب معقدة.",
+    "category": "computer-science",
+    "teacherId": "teacher-2",
+    "level": "advanced",
+    "price": 180,
+    "isFree": false,
+    "duration": "٣٥ ساعة",
+    "lessonsCount": 50,
+    "studentsCount": 430,
+    "rating": 4.7,
+    "reviewCount": 85,
+    "thumbnail": "https://images.unsplash.com/photo-1555099962-4199c345e5dd?w=800&q=80",
+    "tags": ["Angular", "TypeScript", "تطوير الويب", "Frontend", "شهادة"],
+    "objectives": [
+      "فهم معمارية تطبيقات Angular",
+      "التعامل مع TypeScript",
+      "إدارة حالة التطبيق (State Management)",
+      "نشر تطبيقات Angular على خوادم حقيقية"
+    ],
+    "requirements": ["معرفة جيدة بـ JavaScript و TypeScript", "أساسيات HTML و CSS"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "مقدمة في Angular",
+        "lessons": [
+          { "id": "l1", "title": "تثبيت بيئة العمل", "duration": "١٥ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "المكونات (Components) والقوالب", "duration": "٤٥ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية",
+    "certificate": true,
+    "featured": false,
+    "bestseller": false,
+    "lastUpdated": "2024-10-05",
+    "createdAt": "2024-05-10"
+  },
+  {
+    "id": "course-012",
+    "title": "تطوير تطبيقات الهواتف الذكية باستخدام Flutter",
+    "shortDescription": "ابنِ تطبيقات لنظامي iOS و Android بكود واحد",
+    "description": "تعلم كيفية استخدام إطار العمل Flutter ولغة Dart لإنشاء تطبيقات هواتف محمولة أصلية (Native) وجميلة للأندرويد والآيفون بخطوات عملية ومشاريع حقيقية.",
+    "category": "computer-science",
+    "teacherId": "teacher-6",
+    "level": "intermediate",
+    "price": 150,
+    "isFree": false,
+    "duration": "٤٥ ساعة",
+    "lessonsCount": 60,
+    "studentsCount": 850,
+    "rating": 4.9,
+    "reviewCount": 210,
+    "thumbnail": "https://images.unsplash.com/photo-1617043786394-f977fa12eddf?w=800&q=80",
+    "tags": ["Flutter", "Dart", "تطبيقات الهواتف", "iOS", "Android", "شهادة"],
+    "objectives": [
+      "إتقان لغة البرمجة Dart",
+      "تصميم واجهات مستخدم معقدة باستخدام أدوات Flutter",
+      "التكامل مع قواعد بيانات Firebase",
+      "نشر التطبيق على متجري Google Play و App Store"
+    ],
+    "requirements": ["أساسيات البرمجة (أي لغة)"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "أساسيات Flutter و Dart",
+        "lessons": [
+          { "id": "l1", "title": "مقدمة إلى Dart", "duration": "٢٥ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "بناء أول تطبيق Flutter", "duration": "٤٠ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": true,
+    "lastUpdated": "2024-09-28",
+    "createdAt": "2024-03-05"
+  },
+  {
+    "id": "course-013",
+    "title": "علم البيانات والذكاء الاصطناعي باستخدام Python",
+    "shortDescription": "احترف تحليل البيانات وبناء نماذج تعلم الآلة",
+    "description": "دورة متقدمة تركز على التطبيقات العملية للغة بايثون في مجالات علوم البيانات والذكاء الاصطناعي باستخدام مكتبات مثل Pandas, NumPy, و Scikit-Learn.",
+    "category": "computer-science",
+    "teacherId": "teacher-2",
+    "level": "advanced",
+    "price": 200,
+    "isFree": false,
+    "duration": "٦٠ ساعة",
+    "lessonsCount": 80,
+    "studentsCount": 620,
+    "rating": 4.8,
+    "reviewCount": 145,
+    "thumbnail": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+    "tags": ["Python", "علم البيانات", "الذكاء الاصطناعي", "Machine Learning", "شهادة"],
+    "objectives": [
+      "معالجة وتحليل البيانات باستخدام Pandas",
+      "تصوير البيانات بصرياً",
+      "بناء وتدريب نماذج تعلم الآلة",
+      "بناء مشاريع ذكاء اصطناعي متكاملة"
+    ],
+    "requirements": ["إتقان لغة بايثون", "أساسيات الرياضيات والإحصاء"],
+    "curriculum": [
+      {
+        "id": "sec-1",
+        "title": "تحليل البيانات",
+        "lessons": [
+          { "id": "l1", "title": "مقدمة في مكتبة Pandas", "duration": "٣٠ دقيقة", "isFree": true, "type": "video" },
+          { "id": "l2", "title": "تنظيف البيانات", "duration": "٤٥ دقيقة", "isFree": false, "type": "video" }
+        ]
+      }
+    ],
+    "reviews": [],
+    "language": "العربية والإنجليزية",
+    "certificate": true,
+    "featured": true,
+    "bestseller": false,
+    "lastUpdated": "2024-10-15",
+    "createdAt": "2024-07-01"
+  }
+]

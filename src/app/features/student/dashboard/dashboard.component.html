@@ -1,0 +1,171 @@
+<div class="dashboard-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar" [class.sidebar--open]="isSidebarOpen" [style.right]="isSidebarOpen ? '0' : ''" [style.transform]="isSidebarOpen ? 'none' : ''">
+    <div class="sidebar__header">
+      <div class="logo flex items-center gap-1">
+        <span class="logo__icon">🎓</span>
+        <span class="logo__text font-bold text-lg">مساحة الطالب</span>
+      </div>
+      <button class="sidebar__close-btn" (click)="toggleSidebar()">✕</button>
+    </div>
+
+    <nav class="sidebar__nav">
+      <ul class="nav-list">
+        <li class="nav-item">
+          <a routerLink="/student" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}"><i class="icon">📊</i> <span>لوحتي</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/student/courses" class="nav-link" routerLinkActive="active"><i class="icon">📚</i> <span>دوراتي المسجلة</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/student/assignments" class="nav-link" routerLinkActive="active"><i class="icon">📝</i> <span>الاختبارات والواجبات</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/student/certificates" class="nav-link" routerLinkActive="active"><i class="icon">🏆</i> <span>الشهادات</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/student/messages" class="nav-link" routerLinkActive="active"><i class="icon">💬</i> <span>الرسائل</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/student/settings" class="nav-link" routerLinkActive="active"><i class="icon">⚙️</i> <span>الإعدادات</span></a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar__footer">
+      <button class="btn btn--ghost btn--full logout-btn" (click)="logout()">
+        <i class="icon">🚪</i> <span>تسجيل الخروج</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content" [class.shifted]="isSidebarOpen">
+    <header class="topbar glass">
+      <div class="topbar__left flex items-center gap-1">
+        <button class="icon-btn sidebar-toggle" (click)="toggleSidebar()">☰</button>
+        <div class="search-box-mini">
+          <span class="icon">🔍</span>
+          <input type="text" placeholder="ابحث عن دورات...">
+        </div>
+      </div>
+
+      <div class="topbar__right flex items-center gap-1">
+        <button class="icon-btn notifications-btn"><span class="icon">🔔</span><span class="badge-dot"></span></button>
+        <div class="user-profile flex items-center gap-1">
+          <div class="avatar bg-primary text-white">S</div>
+          <div class="user-info hidden-mobile">
+            <span class="user-name font-bold">{{ authService.currentUser()?.displayName || 'طالب جديد' }}</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-content container mt-4">
+      <!-- Welcome Banner -->
+      <div class="card welcome-banner mb-4 p-4 text-white">
+        <div class="welcome-banner__content">
+          <h1 class="welcome-banner__title">مرحباً بعودتك، {{ authService.currentUser()?.displayName || 'أيها الطالب'
+            }}! 👋</h1>
+          <p class="welcome-banner__text">واصل التعلم من حيث توقفت واستكشف دورات جديدة لتطوير مهاراتك.</p>
+          <button class="btn btn--outline mt-2" style="border-color: white; color: white;" routerLink="/courses">استكشاف
+            الدورات</button>
+        </div>
+        <div class="welcome-banner__illustration">
+          <div class="abstract-shape"></div>
+        </div>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="grid grid--3 mb-4">
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-primary-light text-primary">📚</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">الدورات المسجلة</p>
+            <h3 class="stat-card__value font-bold text-xl">4</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-success-light text-success">✅</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">الدورات المكتملة</p>
+            <h3 class="stat-card__value font-bold text-xl">2</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-accent-light text-accent">🏆</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">الشهادات</p>
+            <h3 class="stat-card__value font-bold text-xl">1</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Grid Layout -->
+      <div class="grid content-grid gap-3">
+        <!-- Enrolled Courses -->
+        <div class="card p-4">
+          <h3 class="section-title text-lg mb-3">مواصلة التعلم</h3>
+          <div class="course-list flex flex-col gap-3">
+            <!-- Course 1 -->
+            <div class="course-item flex items-center gap-2">
+              <div class="course-thumb bg-secondary-light"></div>
+              <div class="course-info flex-1">
+                <h4 class="font-bold text-md">برمجة تطبيقات الويب باستخدام Angular</h4>
+                <div class="progress-bar-wrapper mt-1">
+                  <div class="progress-bar">
+                    <div class="progress-fill bg-primary" style="width: 65%;"></div>
+                  </div>
+                  <span class="text-xs text-muted mt-1 block">65% مكتمل</span>
+                </div>
+              </div>
+              <button class="btn btn--outline btn--sm">متابعة</button>
+            </div>
+            <!-- Course 2 -->
+            <div class="course-item flex items-center gap-2 mt-2">
+              <div class="course-thumb bg-info"></div>
+              <div class="course-info flex-1">
+                <h4 class="font-bold text-md">مقدمة في الذكاء الاصطناعي</h4>
+                <div class="progress-bar-wrapper mt-1">
+                  <div class="progress-bar">
+                    <div class="progress-fill bg-primary" style="width: 20%;"></div>
+                  </div>
+                  <span class="text-xs text-muted mt-1 block">20% مكتمل</span>
+                </div>
+              </div>
+              <button class="btn btn--outline btn--sm">متابعة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="card p-4">
+          <h3 class="section-title text-lg mb-3">النشاط الأخير</h3>
+          <ul class="activity-timeline flex flex-col gap-3">
+            <li class="timeline-item flex gap-2">
+              <div class="timeline-icon bg-primary-light text-primary">📝</div>
+              <div class="timeline-content">
+                <p class="font-semibold text-sm">أتممت اختبار الوحدة الأولى</p>
+                <span class="text-xs text-muted">منذ ساعتين</span>
+              </div>
+            </li>
+            <li class="timeline-item flex gap-2 mt-1">
+              <div class="timeline-icon bg-success-light text-success">🏆</div>
+              <div class="timeline-content">
+                <p class="font-semibold text-sm">حصلت على شارة "متعلم نشط"</p>
+                <span class="text-xs text-muted">أمس</span>
+              </div>
+            </li>
+            <li class="timeline-item flex gap-2 mt-1">
+              <div class="timeline-icon bg-info-light text-info">💬</div>
+              <div class="timeline-content">
+                <p class="font-semibold text-sm">رد المعلم على سؤالك في منتدى الدورة</p>
+                <span class="text-xs text-muted">منذ 3 أيام</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

@@ -1,0 +1,37 @@
+{
+  "NAVBAR": {
+    "HOME": "Home",
+    "COURSES": "Courses",
+    "TEACHERS": "Teachers",
+    "SERVICES": "Services",
+    "CONTACT": "Contact Us",
+    "WHATSAPP": "WhatsApp",
+    "WHATSAPP_CONNECT": "Connect via WhatsApp",
+    "LIGHT_MODE": "Switch to light mode",
+    "DARK_MODE": "Switch to dark mode",
+    "SUBTITLE": "Tunisian Educational Platform"
+  },
+  "FOOTER": {
+    "ABOUT": "Sameh Academy, the first distance learning platform in Tunisia. We offer support classes, training courses, and integrated digital services.",
+    "QUICK_LINKS": "Quick Links",
+    "CONTACT_US": "Contact Us",
+    "ALL_RIGHTS_RESERVED": "All Rights Reserved",
+    "SAMEH_ACADEMY": "Sameh Academy"
+  },
+  "HERO": {
+    "BADGE": "The First Educational Platform in Tunisia",
+    "TITLE_1": "Learn Without Limits",
+    "TITLE_2": "With the Best Teachers",
+    "DESCRIPTION": "Sameh Academy platform brings together the best teachers, courses, and educational services in one place. Private tutoring, online courses, and digital services — everything you need to succeed!",
+    "START_LEARNING": "Start Learning Now",
+    "BROWSE_TEACHERS": "Browse Teachers",
+    "SEARCH_PLACEHOLDER": "Search for a subject, teacher, or service...",
+    "SEARCH_TITLE": "Find Your Courses",
+    "STATS": {
+      "TEACHERS": "Certified Teacher",
+      "COURSES": "Educational Course",
+      "STUDENTS": "Benefiting Student",
+      "RATING": "Average Rating"
+    }
+  }
+}

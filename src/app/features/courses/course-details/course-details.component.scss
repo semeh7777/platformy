@@ -1,0 +1,210 @@
+.course-hero {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  padding: 3rem 0 0;
+
+  &__inner {
+    display: flex;
+    gap: 3rem;
+    position: relative;
+  }
+
+  &__content {
+    flex: 1;
+    padding-bottom: 3rem;
+  }
+}
+
+.breadcrumbs {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-bottom: 1rem;
+  a {
+    color: var(--color-primary);
+    text-decoration: none;
+    &:hover { text-decoration: underline; }
+  }
+}
+
+.course-title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--color-text-primary);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.course-desc {
+  font-size: 1.1rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 800px;
+}
+
+.course-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+
+  &__item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.95rem;
+  }
+  &__icon { font-size: 1.2rem; }
+}
+
+.teacher-link {
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 700;
+  &:hover { text-decoration: underline; }
+}
+
+.course-booking-card {
+  width: 380px;
+  flex-shrink: 0;
+  transform: translateY(2rem);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+  z-index: 10;
+  background: var(--color-bg);
+
+  .booking-thumb {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .booking-body {
+    padding: 1.5rem;
+  }
+}
+
+.price-section {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  justify-content: center;
+
+  .price-amount {
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--color-text-primary);
+  }
+  .price-currency {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--color-text-secondary);
+  }
+  .price-free {
+    font-size: 2rem;
+    font-weight: 900;
+    color: var(--color-success);
+  }
+}
+
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  li {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 0.75rem;
+  }
+}
+
+.course-layout {
+  display: flex;
+  gap: 3rem;
+}
+
+.course-main {
+  flex: 1;
+  max-width: 800px;
+}
+
+.section-heading {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.learning-objectives {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  @media (max-width: 768px) { grid-template-columns: 1fr; }
+
+  li {
+    display: flex;
+    gap: 0.75rem;
+    font-size: 0.95rem;
+    color: var(--color-text-primary);
+    .check { color: var(--color-success); font-weight: 900; }
+  }
+}
+
+.requirements-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  li {
+    font-size: 0.95rem;
+    color: var(--color-text-secondary);
+    margin-bottom: 0.5rem;
+  }
+}
+
+.course-long-desc {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  p { margin-bottom: 1rem; }
+}
+
+.mobile-booking-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: var(--color-surface);
+  border-top: 1px solid var(--color-border);
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.1);
+  z-index: 100;
+
+  .price {
+    display: flex;
+    align-items: baseline;
+    gap: 0.25rem;
+  }
+  .price-amount { font-size: 1.5rem; font-weight: 800; }
+  .price-currency { font-size: 0.875rem; color: var(--color-text-muted); }
+  .price-free { font-size: 1.25rem; font-weight: 800; color: var(--color-success); }
+}
+
+.desktop-only { @media (max-width: 1023px) { display: none !important; } }
+.mobile-only { @media (min-width: 1024px) { display: none !important; } }
+
+.flex { display: flex; }
+.gap-2 { gap: 0.5rem; }
+.mt-4 { margin-top: 1.5rem; }
+.mb-4 { margin-bottom: 1.5rem; }
+.mb-6 { margin-bottom: 2rem; }
+.p-6 { padding: 1.5rem; }
+.py-8 { padding-top: 3rem; padding-bottom: 3rem; }

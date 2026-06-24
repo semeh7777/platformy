@@ -1,0 +1,187 @@
+<div class="dashboard-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar" [class.sidebar--open]="isSidebarOpen" [style.right]="isSidebarOpen ? '0' : ''" [style.transform]="isSidebarOpen ? 'none' : ''">
+    <div class="sidebar__header">
+      <div class="logo flex items-center gap-1">
+        <span class="logo__icon">👨‍🏫</span>
+        <span class="logo__text font-bold text-lg">مساحة المعلم</span>
+      </div>
+      <button class="sidebar__close-btn" (click)="toggleSidebar()">✕</button>
+    </div>
+
+    <nav class="sidebar__nav">
+      <ul class="nav-list">
+        <li class="nav-item">
+          <a routerLink="/teacher" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}"><i class="icon">📊</i> <span>الرئيسية</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/teacher/courses" class="nav-link" routerLinkActive="active"><i class="icon">📚</i> <span>دوراتي</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/teacher/students" class="nav-link" routerLinkActive="active"><i class="icon">👨‍🎓</i> <span>طلابي</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/teacher/reports" class="nav-link" routerLinkActive="active"><i class="icon">📈</i> <span>التقارير</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/teacher/messages" class="nav-link" routerLinkActive="active"><i class="icon">💬</i> <span>الرسائل</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/teacher/settings" class="nav-link" routerLinkActive="active"><i class="icon">⚙️</i> <span>الإعدادات</span></a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar__footer">
+      <button class="btn btn--ghost btn--full logout-btn" (click)="logout()">
+        <i class="icon">🚪</i> <span>تسجيل الخروج</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content" [class.shifted]="isSidebarOpen">
+    <header class="topbar glass">
+      <div class="topbar__left flex items-center gap-1">
+        <button class="icon-btn sidebar-toggle" (click)="toggleSidebar()">☰</button>
+        <div class="search-box-mini">
+          <span class="icon">🔍</span>
+          <input type="text" placeholder="ابحث في دوراتك وطلابك...">
+        </div>
+      </div>
+
+      <div class="topbar__right flex items-center gap-1">
+        <button class="icon-btn notifications-btn"><span class="icon">🔔</span><span class="badge-dot"></span></button>
+        <div class="user-profile flex items-center gap-1">
+          <div class="avatar bg-secondary text-white">T</div>
+          <div class="user-info hidden-mobile">
+            <span class="user-name font-bold">{{ authService.currentUser()?.displayName || 'أستاذ' }}</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-content container mt-4">
+      <!-- Welcome Banner -->
+      <div class="card welcome-banner mb-4 p-4 text-white" style="background: var(--gradient-hero);">
+        <div class="welcome-banner__content">
+          <h1 class="welcome-banner__title">أهلاً بك، {{ authService.currentUser()?.displayName || 'أستاذ' }}! 👋</h1>
+          <p class="welcome-banner__text">إليك نظرة عامة على دوراتك وطلابك اليوم. هل أنت مستعد لإضافة محتوى جديد؟</p>
+          <button class="btn btn--primary mt-2">إضافة دورة جديدة ➕</button>
+        </div>
+        <div class="welcome-banner__illustration">
+          <div class="abstract-shape"></div>
+        </div>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="grid grid--4 mb-4">
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-primary-light text-primary">📚</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">الدورات</p>
+            <h3 class="stat-card__value font-bold text-xl">5</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-secondary-light text-secondary">👨‍🎓</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">إجمالي الطلاب</p>
+            <h3 class="stat-card__value font-bold text-xl">342</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-success-light text-success">⭐</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">متوسط التقييم</p>
+            <h3 class="stat-card__value font-bold text-xl">4.8</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-accent-light text-accent">💰</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">أرباح الشهر</p>
+            <h3 class="stat-card__value font-bold text-xl">1,250$</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Grid Layout -->
+      <div class="grid content-grid gap-3">
+        <!-- My Courses -->
+        <div class="card p-4">
+          <div class="flex justify-between items-center mb-3">
+            <h3 class="section-title text-lg" style="margin:0;">دوراتي الأخيرة</h3>
+            <a routerLink="/teacher/courses" class="text-primary text-sm font-semibold hover-underline">عرض الكل</a>
+          </div>
+          <div class="course-list flex flex-col gap-3">
+            <!-- Course 1 -->
+            <div class="course-item flex items-center gap-2">
+              <div class="course-thumb bg-secondary-light"></div>
+              <div class="course-info flex-1">
+                <h4 class="font-bold text-md">تطوير تطبيقات الويب (متقدم)</h4>
+                <div class="flex gap-2 text-xs text-muted mt-1">
+                  <span>👨‍🎓 120 طالب</span>
+                  <span>⭐ 4.9</span>
+                </div>
+              </div>
+              <button class="btn btn--ghost btn--sm">تعديل</button>
+            </div>
+            <!-- Course 2 -->
+            <div class="course-item flex items-center gap-2 mt-2">
+              <div class="course-thumb bg-info"></div>
+              <div class="course-info flex-1">
+                <h4 class="font-bold text-md">أساسيات قواعد البيانات</h4>
+                <div class="flex gap-2 text-xs text-muted mt-1">
+                  <span>👨‍🎓 85 طالب</span>
+                  <span>⭐ 4.7</span>
+                </div>
+              </div>
+              <button class="btn btn--ghost btn--sm">تعديل</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Students -->
+        <div class="card p-4">
+          <h3 class="section-title text-lg mb-3">أحدث الطلاب انضماماً</h3>
+          <ul class="student-list flex flex-col gap-3">
+            <li class="flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2">
+                <div class="avatar bg-primary-light text-primary" style="width:32px; height:32px; font-size: 0.8rem;">ع
+                </div>
+                <div>
+                  <p class="font-semibold text-sm">عمر سالم</p>
+                  <span class="text-xs text-muted">انضم إلى دورة الويب</span>
+                </div>
+              </div>
+              <span class="text-xs text-muted">اليوم</span>
+            </li>
+            <li class="flex items-center justify-between gap-2 mt-1">
+              <div class="flex items-center gap-2">
+                <div class="avatar bg-success-light text-success" style="width:32px; height:32px; font-size: 0.8rem;">س
+                </div>
+                <div>
+                  <p class="font-semibold text-sm">سارة أحمد</p>
+                  <span class="text-xs text-muted">انضمت إلى قواعد البيانات</span>
+                </div>
+              </div>
+              <span class="text-xs text-muted">أمس</span>
+            </li>
+            <li class="flex items-center justify-between gap-2 mt-1">
+              <div class="flex items-center gap-2">
+                <div class="avatar bg-accent-light text-accent" style="width:32px; height:32px; font-size: 0.8rem;">م
+                </div>
+                <div>
+                  <p class="font-semibold text-sm">محمد حسن</p>
+                  <span class="text-xs text-muted">انضم إلى دورة الويب</span>
+                </div>
+              </div>
+              <span class="text-xs text-muted">منذ يومين</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

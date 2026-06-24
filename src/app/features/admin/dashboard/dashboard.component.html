@@ -1,0 +1,165 @@
+<div class="dashboard-layout">
+  <!-- Sidebar -->
+  <aside class="sidebar" [class.sidebar--open]="isSidebarOpen" [style.right]="isSidebarOpen ? '0' : ''" [style.transform]="isSidebarOpen ? 'none' : ''">
+    <div class="sidebar__header">
+      <div class="logo flex items-center gap-1">
+        <span class="logo__icon">👑</span>
+        <span class="logo__text font-bold text-lg">لوحة الإدارة</span>
+      </div>
+      <button class="sidebar__close-btn" (click)="toggleSidebar()">✕</button>
+    </div>
+
+    <nav class="sidebar__nav">
+      <ul class="nav-list">
+        <li class="nav-item">
+          <a routerLink="/admin" class="nav-link" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}"><i class="icon">📊</i> <span>لوحة القيادة</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/admin/users" class="nav-link" routerLinkActive="active"><i class="icon">👥</i> <span>المستخدمين</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/admin/teachers" class="nav-link" routerLinkActive="active"><i class="icon">👨‍🏫</i> <span>المعلمين</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/admin/courses" class="nav-link" routerLinkActive="active"><i class="icon">📚</i> <span>الدورات</span></a>
+        </li>
+        <li class="nav-item">
+          <a routerLink="/admin/settings" class="nav-link" routerLinkActive="active"><i class="icon">⚙️</i> <span>الإعدادات</span></a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="sidebar__footer">
+      <button class="btn btn--ghost btn--full logout-btn" (click)="logout()">
+        <i class="icon">🚪</i> <span>تسجيل الخروج</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content" [class.shifted]="isSidebarOpen">
+    <header class="topbar glass">
+      <div class="topbar__left flex items-center gap-1">
+        <button class="icon-btn sidebar-toggle" (click)="toggleSidebar()">☰</button>
+        <div class="search-box-mini">
+          <span class="icon">🔍</span>
+          <input type="text" placeholder="ابحث عن مستخدمين، دورات...">
+        </div>
+      </div>
+
+      <div class="topbar__right flex items-center gap-1">
+        <button class="icon-btn notifications-btn"><span class="icon">🔔</span><span class="badge-dot"></span></button>
+        <div class="user-profile flex items-center gap-1">
+          <div class="avatar bg-danger text-white">A</div>
+          <div class="user-info hidden-mobile">
+            <span class="user-name font-bold">{{ authService.currentUser()?.displayName || 'مدير النظام' }}</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="dashboard-content container mt-4">
+      <!-- Welcome Banner -->
+      <div class="card welcome-banner mb-4 p-4 text-white" style="background: var(--gradient-primary);">
+        <div class="welcome-banner__content">
+          <h1 class="welcome-banner__title">مرحباً بعودتك، {{ authService.currentUser()?.displayName || 'المدير' }} 👑
+          </h1>
+          <p class="welcome-banner__text">إليك نظرة عامة على أداء المنصة اليوم والإحصائيات الرئيسية.</p>
+        </div>
+        <div class="welcome-banner__illustration">
+          <div class="abstract-shape"></div>
+        </div>
+      </div>
+
+      <!-- Stats Grid -->
+      <div class="grid grid--4 mb-4">
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-primary-light text-primary">👨‍🎓</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">إجمالي الطلاب</p>
+            <h3 class="stat-card__value font-bold text-xl">1,245</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-secondary-light text-secondary">👨‍🏫</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">المعلمين</p>
+            <h3 class="stat-card__value font-bold text-xl">48</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-info-light text-info">📚</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">الدورات النشطة</p>
+            <h3 class="stat-card__value font-bold text-xl">156</h3>
+          </div>
+        </div>
+        <div class="card stat-card flex items-center gap-2 p-3">
+          <div class="stat-card__icon bg-success-light text-success">💰</div>
+          <div class="stat-card__info flex-1">
+            <p class="stat-card__label text-muted text-sm">الإيرادات (د.ت)</p>
+            <h3 class="stat-card__value font-bold text-xl">24,500</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Grid Layout -->
+      <div class="grid content-grid gap-3">
+        <!-- Add Teacher Quick Action -->
+        <div class="card p-4">
+          <h3 class="section-title text-lg mb-3" style="margin:0;">إضافة معلم جديد</h3>
+          <form class="mt-3 flex flex-col gap-3">
+            <div class="grid" style="grid-template-columns: 1fr 1fr; gap:1rem;">
+              <div class="input-wrapper">
+                <input type="text" class="form-input"
+                  style="width:100%; padding:0.75rem; border:1px solid var(--color-border); border-radius:0.5rem; background: var(--color-bg); color: var(--color-text-primary);"
+                  placeholder="اسم المعلم">
+              </div>
+              <div class="input-wrapper">
+                <input type="email" class="form-input"
+                  style="width:100%; padding:0.75rem; border:1px solid var(--color-border); border-radius:0.5rem; background: var(--color-bg); color: var(--color-text-primary);"
+                  placeholder="البريد الإلكتروني">
+              </div>
+            </div>
+            <div class="input-wrapper">
+              <input type="text" class="form-input"
+                style="width:100%; padding:0.75rem; border:1px solid var(--color-border); border-radius:0.5rem; background: var(--color-bg); color: var(--color-text-primary);"
+                placeholder="المادة الدراسية / التخصص">
+            </div>
+            <button type="button" class="btn btn--primary mt-2" style="justify-content:center;">إرسال دعوة</button>
+          </form>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="card p-4">
+          <h3 class="section-title text-lg mb-3">النشاط الأخير في المنصة</h3>
+          <ul class="activity-timeline flex flex-col gap-3">
+            <li class="timeline-item flex gap-2">
+              <div class="timeline-icon bg-primary-light text-primary">👨‍🎓</div>
+              <div class="timeline-content">
+                <p class="font-semibold text-sm">طالب جديد <strong class="text-primary">أحمد محمود</strong> قام بالتسجيل
+                </p>
+                <span class="text-xs text-muted">منذ 10 دقائق</span>
+              </div>
+            </li>
+            <li class="timeline-item flex gap-2 mt-1">
+              <div class="timeline-icon bg-secondary-light text-secondary">📚</div>
+              <div class="timeline-content">
+                <p class="font-semibold text-sm">المعلم <strong class="text-secondary">سارة خليل</strong> أضافت دورة
+                  جديدة</p>
+                <span class="text-xs text-muted">منذ ساعتين</span>
+              </div>
+            </li>
+            <li class="timeline-item flex gap-2 mt-1">
+              <div class="timeline-icon bg-success-light text-success">⚙️</div>
+              <div class="timeline-content">
+                <p class="font-semibold text-sm">تم تحديث إعدادات النظام بنجاح</p>
+                <span class="text-xs text-muted">أمس</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>

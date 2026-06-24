@@ -1,0 +1,72 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "mathematics",
+    "name": "الرياضيات",
+    "description": "دروس في الجبر والهندسة والتحليل والإحصاء لكل المستويات",
+    "icon": "📐",
+    "color": "linear-gradient(135deg, #2563EB, #1D4ED8)",
+    "courseCount": 24,
+    "teacherCount": 12
+  },
+  {
+    "id": "cat-2",
+    "slug": "physics",
+    "name": "الفيزياء",
+    "description": "فهم قوانين الطبيعة والظواهر الفيزيائية بطريقة مبسطة وعملية",
+    "icon": "⚛️",
+    "color": "linear-gradient(135deg, #7C3AED, #5B21B6)",
+    "courseCount": 18,
+    "teacherCount": 9
+  },
+  {
+    "id": "cat-3",
+    "slug": "computer-science",
+    "name": "علوم الحاسوب",
+    "description": "البرمجة والذكاء الاصطناعي وتطوير الويب والتطبيقات",
+    "icon": "💻",
+    "color": "linear-gradient(135deg, #059669, #047857)",
+    "courseCount": 31,
+    "teacherCount": 15
+  },
+  {
+    "id": "cat-4",
+    "slug": "economics",
+    "name": "الاقتصاد",
+    "description": "مبادئ الاقتصاد الكلي والجزئي والمالية للبكالوريا والجامعة",
+    "icon": "📈",
+    "color": "linear-gradient(135deg, #D97706, #B45309)",
+    "courseCount": 15,
+    "teacherCount": 8
+  },
+  {
+    "id": "cat-5",
+    "slug": "management",
+    "name": "التصرف",
+    "description": "إدارة الأعمال والتسويق والمحاسبة وريادة المشاريع",
+    "icon": "🏢",
+    "color": "linear-gradient(135deg, #DC2626, #B91C1C)",
+    "courseCount": 12,
+    "teacherCount": 7
+  },
+  {
+    "id": "cat-6",
+    "slug": "languages",
+    "name": "اللغات",
+    "description": "تعلم الفرنسية والإنجليزية والألمانية والإيطالية والإسبانية",
+    "icon": "🌍",
+    "color": "linear-gradient(135deg, #0EA5E9, #0284C7)",
+    "courseCount": 28,
+    "teacherCount": 18
+  },
+  {
+    "id": "cat-7",
+    "slug": "other",
+    "name": "مواد أخرى",
+    "description": "التاريخ والجغرافيا والفلسفة والعلوم الطبيعية وغيرها",
+    "icon": "📚",
+    "color": "linear-gradient(135deg, #6366F1, #4F46E5)",
+    "courseCount": 20,
+    "teacherCount": 11
+  }
+]
